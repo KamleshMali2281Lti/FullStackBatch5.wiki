@@ -2,6 +2,15 @@
 
 ## Softwares to be installed for practicing the concepts and implementing use case
 
+***
+Please note : Either you can 
+1. Raise iRequest to get these softwares installed on your LTI machine,
+2. Use your personal laptop,
+3. Use online free version of IDE and tools as detailed in section [Dev Environments Built for the Cloud](#CloudDevEnv),
+4. Use your own cloud account(AWS/Azure/GCP/Oracle etc.) to get software installed on Virtual machine.
+***
+
+
 1. [Technical Spec – Solution Development Environment](#TechSpec)
 > 1.1. [Front End layer](#FrontEndLayer)
  
