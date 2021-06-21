@@ -6,7 +6,7 @@ Please fill the form available at
 
 
 ### Session outline
-#### 1. 	Course details: 
+#### 1. Course details: 
 > ##### * 	Walkthrough of course outline from Degreed for both Foundation and Advance courses
 > ##### * 	Walkthrough of usecase for both Foundation and Advance courses
 > ##### * 	Overview on IDE, Online tools, Installables for FullStack course as detailed on wiki page
@@ -20,11 +20,11 @@ Please fill the form available at
 
 ## 1. Usecase documents
 
-[Foundation - Java Fullstack use case]()
-[Foundation - .NET Fullstack use case]()
+[Foundation - Java Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/FitnessApp_UseCase_JavaFullStack.docx)
+[Foundation - .NET Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/FitnessApp_UseCase_.NETFullStack.docx)
 
-[Advance - Java Fullstack use case]()
-[Advance- .NET Fullstack use case]()
+[Advance - Java Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/WebsiteAdministration_UseCase_JavaFullStack.docx)
+[Advance- .NET Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/WebsiteAdministration_UseCase_NetFullStack.docx)
 
 ***
 
