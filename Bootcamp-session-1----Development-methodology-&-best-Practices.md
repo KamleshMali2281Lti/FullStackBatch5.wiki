@@ -10,8 +10,8 @@
 #### 1. Course details: 
 > ##### * 	Walkthrough of course outline from Degreed for both Foundation and Advance courses
 > ##### * 	Walkthrough of usecase for both Foundation and Advance courses
-> ##### * 	Overview on IDE, Online tools, Installables for FullStack course as detailed on wiki page
-> ##### * 	Week wise demo-able artifacts from usecase implementation for both Foundation and Advance courses
+>> ###### * 	Overview on IDE, Online tools, Installables for FullStack course as detailed on wiki page
+>> ###### * 	Week wise demo-able artifacts from usecase implementation for both Foundation and Advance courses
 #### 2.	Methods: 
 > ##### *	Coding standards and guidelines
 > ##### *	Test Driven Development (TDD) approach 
@@ -30,7 +30,7 @@
 ***
 
 ## 2. Softwares to be installed 
-Refer the list of softwares to be installed at [here](https://github.com/KamleshMali2281Lti/FullStackBatch5/wiki/Fullstack-course-software-inventory-for-installation)
+Refer the list of softwares to be installed from usecase document or at [here](https://github.com/KamleshMali2281Lti/FullStackBatch5/wiki/Fullstack-course-software-inventory-for-installation)
 
 ***
 
