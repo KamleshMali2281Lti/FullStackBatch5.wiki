@@ -1,6 +1,4 @@
-# Welcome to Fullstack batch 5
-
-## Bootcamp session 1 on Development methodology & best Practices
+# Welcome to Fullstack batch 5 - Bootcamp session 1 on Development methodology & best Practices
 
 Please fill the form available at 
 
