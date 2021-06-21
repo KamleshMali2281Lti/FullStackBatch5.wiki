@@ -18,11 +18,11 @@ Please fill the form available at
 
 ## 1. Usecase documents
 
-[Foundation - Java Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/FitnessApp_UseCase_JavaFullStack.docx)
-[Foundation - .NET Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/FitnessApp_UseCase_.NETFullStack.docx)
+* [Foundation - Java Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/FitnessApp_UseCase_JavaFullStack.docx)
+* [Foundation - .NET Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/FitnessApp_UseCase_.NETFullStack.docx)
 
-[Advance - Java Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/WebsiteAdministration_UseCase_JavaFullStack.docx)
-[Advance- .NET Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/WebsiteAdministration_UseCase_NetFullStack.docx)
+* [Advance - Java Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/WebsiteAdministration_UseCase_JavaFullStack.docx)
+* [Advance- .NET Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/WebsiteAdministration_UseCase_NetFullStack.docx)
 
 ***
 
