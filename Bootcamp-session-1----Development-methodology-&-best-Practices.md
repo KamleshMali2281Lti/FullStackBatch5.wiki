@@ -1,7 +1,10 @@
 # Welcome to Fullstack batch 5 - Bootcamp session 1 on Development methodology & best Practices
 
-Please fill the form available at https://forms.office.com/r/QRYavimQ8Q (Use LTI SSO to access the form)
+## Please fill the form available at https://forms.office.com/r/QRYavimQ8Q (Use LTI SSO to access the form)
 
+***
+## PPT used in KickOff Sessions are available here for [Foundation](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/Full%20Stack%20Training%20Foundation.pptx), [Advance](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/Full%20Stack%20Training%20Advanced.pptx) 
+***
 
 ### Session outline
 #### 1. Course details: 
