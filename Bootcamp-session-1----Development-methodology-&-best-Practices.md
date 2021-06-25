@@ -3,7 +3,7 @@
 ### Please fill the form available at https://forms.office.com/r/QRYavimQ8Q (Use LTI SSO to access the form)
 
 ***
-### PPT used in KickOff Sessions are available here for [Foundation](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/Full%20Stack%20Training%20Foundation.pptx), [Advance](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/Full%20Stack%20Training%20Advanced.pptx) 
+### PPT used in KickOff Sessions are available here for [Foundation](https://github.com/KamleshMali2281Lti/FullStackBatch5/raw/main/Full%20Stack%20Training%20Foundation.pptx), [Advance](https://github.com/KamleshMali2281Lti/FullStackBatch5/raw/main/Full%20Stack%20Training%20Advanced.pptx) 
 ***
 
 ### Session outline
@@ -21,11 +21,11 @@
 
 ## 1. Usecase documents
 
-* [Foundation - Java Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/FitnessApp_UseCase_JavaFullStack.docx)
-* [Foundation - .NET Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/FitnessApp_UseCase_.NETFullStack.docx)
+* [Foundation - Java Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/raw/main/FitnessApp_UseCase_JavaFullStack.docx)
+* [Foundation - .NET Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/raw/main/FitnessApp_UseCase_.NETFullStack.docx)
 
-* [Advance - Java Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/WebsiteAdministration_UseCase_JavaFullStack.docx)
-* [Advance- .NET Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/blob/main/WebsiteAdministration_UseCase_NetFullStack.docx)
+* [Advance - Java Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/raw/main/WebsiteAdministration_UseCase_JavaFullStack.docx)
+* [Advance- .NET Fullstack use case](https://github.com/KamleshMali2281Lti/FullStackBatch5/raw/main/WebsiteAdministration_UseCase_NetFullStack.docx)
 
 ***
 
