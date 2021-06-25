@@ -3,7 +3,7 @@
 ### Please fill the form available at https://forms.office.com/r/R8jGvd4WWs (Use LTI SSO to access the form)
 
 ***
-### PPT used in KickOff Sessions are available here for [KickOff Session PPT](https://github.com/KamleshMali2281Lti/FullStackBatch5/raw/main/Full%20Stack%20Training%20-%20DE.pptx)
+### PPT used in KickOff Sessions are available [here](https://github.com/KamleshMali2281Lti/FullStackBatch5/raw/main/Full%20Stack%20Training%20-%20DE.pptx)
 ***
 
 ### Session outline
