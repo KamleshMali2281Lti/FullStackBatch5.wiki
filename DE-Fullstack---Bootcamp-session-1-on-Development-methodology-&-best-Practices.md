@@ -11,12 +11,12 @@
 #### 1. Course details: 
 > ##### * 	Walkthrough of course outline from Degreed for Fullstack courses,
 > ##### * 	Overview on IDE, Online tools, Installables for FullStack courses,
->> ###### * 	Walkthrough of usecase for Fullstack courses with details on week wise demo-able artifacts from usecase implementation 
+> ###### * 	Walkthrough of usecase for Fullstack courses with details on week wise demo-able artifacts from usecase implementation 
 #### 2.	Methods: 
 > ##### *	Coding standards and guidelines
 > ##### *	Test Driven Development (TDD) approach 
 > ##### *	Version control  
-#### 3.	Q&A: 
+#### 3.	Q&A
 ***
 
 ## 1. Usecase documents
@@ -57,13 +57,13 @@ https://www.gitpod.io/docs/languages-and-frameworks/#languages--frameworks
 
 ## 4. Coding Standards and Guidelines <a name="CodingStandard"></a>
 
-Throughout the implementation of use case, standard naming and coding guidelines needs to be followed for GUI and .NET in order to
+Throughout the implementation of use case, standard naming and coding guidelines needs to be followed for UI and Java/.NET in order to
 
 - produce easily readable,
-- consistent code with proper naming conventions
+- consistent code with proper naming conventions,
 - achieve robustness,
 - maintainable code through proper exceptional handling and logging,
-- assist software portability,
+- assist software portability.
 
 Refer these links for more details around coding standards 
 
